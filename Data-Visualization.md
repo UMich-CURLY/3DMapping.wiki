@@ -1,4 +1,4 @@
-## Visualizing Processed Scenes
+## Processed Scenes
 - ### [ConcatLiDAR.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/CarlaUtils.py)
      * Given a source directory, loads point clouds and transforms by their pose to world coordinates.
      * Iterates through frames, adding point clouds without removing previous ones.
@@ -11,12 +11,12 @@
      * Similar to VisualizeScene.py, however visualizes semantic mapping data, which includes an extra split.
      * Not directly used for MotionSC. 
 
-## Visualizing Raw Data
+## Raw Data
 - ### [VisualizeLidar.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Visualization/VisualizeLidar.py)
      * Visualize raw sensor data before processed into a semantic scene. 
      * Transforms all sensors to world coordinates, then displays the union of all semantic point clouds in Open3D. 
      * Used to check all sensors. 
 
-## Visualizing Predictions
+## Predictions
 - ### [plot_voxels.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Visualization/catkin_ws/src/plot_voxels/src/plot_voxels.py)
      * ROS Node for visualizing all baseline model predictions simultaneously with ground truth bird's eye view image.
