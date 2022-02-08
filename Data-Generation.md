@@ -1,8 +1,20 @@
 ## CARLA
 - ### [CarlaUtils.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/CarlaUtils.py)
+     * Utility functions for generating raw data from CARLA. 
+     * Generate autonomous pedestrian and vehicular traffic.
+     * Callbacks for sensors to save data. 
+     * Create sensors from blueprints. 
 - ### [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py)
+     * Obtain and record raw sensor data. Imports utilities from CarlaUtils.py. 
+     * Parameters are passed to the main function from a dictionary in the bottom of the file. 
+     * To use, first start an instance of CARLA (i.e. ./CarlaUE4.sh), then run GatherCarlaData.py to connect and record data. 
 
 ## Scene Generation
 - ### [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py)
+     * Process raw CARLA data and generate semantic voxel grids. 
+     * Parameters are located in the main function at the bottom of the file, and include coordinate system (Cylindrical or Cartesian), grid dimensions, free space sampling resolution, and data location.
+     * After raw data is generated, run this script to process the data and create a semantic volume. 
 - ### [ShapeContainer.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/ShapeContainer.py)
+     * Helper class for semantic volumes. 
 - ### [DBKIData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/DBKIData.py)
+     * Generate data similar to SceneCompletion.py, however in a format for running with semantic mapping algorithms. 
