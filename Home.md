@@ -1,1 +1,1 @@
-Welcome to the 3DMapping wiki!
+Welcome to the 3DMapping wiki! Here you will find brief descriptions of each file in our repository. Click on a header, then read the notes below each file name. To run our software, follow these instructions:
