@@ -14,6 +14,7 @@
      * Process raw CARLA data and generate semantic voxel grids. 
      * Parameters are located in the main function at the bottom of the file, and include coordinate system (Cylindrical or Cartesian), grid dimensions, free space sampling resolution, and data location.
      * After raw data is generated, run this script to process the data and create a semantic volume. 
+     * A JSON file with the parameters of the semantic volume including size, resolution, and coordinate system, are saved in the folder "evaluations".
 - ### [ShapeContainer.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/ShapeContainer.py)
      * Helper class for semantic volumes. 
 - ### [DBKIData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/DBKIData.py)
