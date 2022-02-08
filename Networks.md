@@ -12,5 +12,5 @@
 ## SSCNet
 - ### [SSCNet.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Models/SSCNet.py)
      * SSCNet (6) model, with implementation from (3).
-- ### [SSCNet_full.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Models/SSCNet.py)
+- ### [SSCNet_full.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Models/SSCNet_full.py)
      * SSCNet (6) full model, with implementation from (3). Deconvolution is added to the output to create a finer resolution prediction.
