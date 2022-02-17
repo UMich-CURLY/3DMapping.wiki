@@ -1,4 +1,13 @@
 ## Processed Scenes
+To visualize the data you may have to install the following dependencies.
+ - `Open3d`
+ - `PIL`
+ - `psutil`
+ - `matplotlib`
+ 
+ To use the prediction funtion, you shoudl have [ROS](https://www.ros.org/) installed.
+
+## Introduction of Scripts
 - ### [ConcatLiDAR.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/CarlaUtils.py)
      * Given a source directory, loads point clouds and transforms by their pose to world coordinates.
      * Iterates through frames, adding point clouds without removing previous ones.

@@ -8,6 +8,20 @@
      * Obtain and record raw sensor data. Imports utilities from CarlaUtils.py. 
      * Parameters are passed to the main function from a dictionary in the bottom of the file. 
      * To use, first start an instance of CARLA (i.e. ./CarlaUE4.sh), then run GatherCarlaData.py to connect and record data. 
+     * The directory generated is explained below
+          * bev: bird-eye-view images
+          * instancesXX: per point instance from the XX lidar
+          * labelsXX: per point label from the XX lidar
+          * poseXX: XX lidar position in the world
+          * velocitiesXX: per point velocity from the XX lidar
+          * velodyneXX: point cloud from the XX lidar
+          * timesXX.txt: timestamp at each frame from the XX lidar
+          * recording.log: log file that enables playback using Carla
+          * More information about the sensor we use could be found in the official [Carla wiki](https://carla.readthedocs.io/en/0.9.13/ref_sensors/#semantic-lidar-sensor)
+
+
+
+
 
 ## Scene Generation
 - ### [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py)

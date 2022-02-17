@@ -20,4 +20,4 @@ To run our software, follow these instructions:
 ## 4. Test Model
 - Edit [Test.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Test.py) with your model location and boolean flags for any tests you wish to perform.
 - Run Test.py to obtain your results.
-- Run any 
+- Run any
