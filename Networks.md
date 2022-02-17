@@ -14,3 +14,6 @@
      * SSCNet (6) model, with implementation from (3).
 - ### [SSCNet_full.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Models/SSCNet_full.py)
      * SSCNet (6) full model, with implementation from (3). Deconvolution is added to the output to create a finer resolution prediction.
+
+## JS3C-Net
+The JS3C-Net is one of the state-of-the-art algorithms on semantic scene completion. However, due to its complicated dependencies and outdated libraries used, we decide to separate it from this package. We made a forked version of [JS3C-Net](https://github.com/Song-Jingyu/JS3C-Net) for the CarlaSC dataset. You can check the readme of that repository on how to run training and testing.
