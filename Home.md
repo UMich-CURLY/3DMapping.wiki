@@ -4,9 +4,10 @@ To run our software, follow these instructions:
 
 ## 1. Generate Raw Data
 - Start CARLA: ./CarlaUE4.sh
+  - We tested on Carla V0.9.13 with Python 3.7. You can follow the [official document](https://docs.google.com/document/d/1b0g5tfJRHigIyOFeArp31dIRGx2TPvbc1XP9vwPNHSA/edit) on getting started with Carla.
 - Edit parameters in the bottom of [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py) as desired.
 - Run GatherCarlaData.py to begin saving raw data.
-- Stop CARLA when enough data has been obtained. 
+- Stop CARLA when enough data has been obtained. The maps of town 06, 07, 10 could be downloaded to generate more data.
 
 ## 2. Process Data
 - Edit parameters in the bottom of [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py) as desired, especially where the raw data is located.
