@@ -14,10 +14,9 @@ To run our software, follow these instructions:
 - Run SceneCompletion.py to generate processed semantic scenes. 
 
 ## 3. Train Model
-- Edit the parameters at the top of [Train.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Train.py) with the location of your completed data, and the model you wish to train.
-- Run Train.py, and it will train your model while saving the training meta data and weights.
+- Edit the parameters at the top of [train_carla.py](https://github.com/UMich-CURLY/3DMapping/blob/main/train_carla.py) with the location of your completed data, and the model you wish to train.
+- Run train_carla.py, and it will train your model while saving the training meta data and weights.
 
 ## 4. Test Model
-- Edit [Test.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Test.py) with your model location and boolean flags for any tests you wish to perform.
-- Run Test.py to obtain your results.
-- Run any
+- Edit [test_carla.py](https://github.com/UMich-CURLY/3DMapping/blob/main/test_carla.py) with your model location and boolean flags for any tests you wish to perform.
+- Run test_carla.py to obtain your results.
