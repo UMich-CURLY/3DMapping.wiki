@@ -7,6 +7,11 @@
 - ### [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py)
      * Obtain and record raw sensor data. Imports utilities from CarlaUtils.py. 
      * Parameters are passed to the main function from a dictionary in the bottom of the file. 
+          * storage_dir (where output are stored)
+          * new_world (town number)
+          * num_vehicles (total vehicles)
+          * num_walkers (total pedestrians)
+          * num_sensors (total lidars)
      * To use, first start an instance of CARLA (i.e. ./CarlaUE4.sh), then run GatherCarlaData.py to connect and record data. 
      * The directory generated is explained below
           * bev: bird-eye-view images
