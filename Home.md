@@ -6,6 +6,8 @@ To run our software, follow these instructions:
 - Start CARLA: ./CarlaUE4.sh
   - We tested on Carla V0.9.13 with Python 3.7. You can follow the [official document](https://carla.readthedocs.io/en/0.9.13/start_quickstart/) on getting started with Carla.
 - Edit parameters in the bottom of [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py) as desired.
+  - storage_dir, new_world (Town number), num_vehicles, num_walkers, num_sensors
+
 - Run GatherCarlaData.py to begin saving raw data.
 - Stop CARLA when enough data has been obtained. The maps of town 06, 07, 10 could be downloaded to generate more data.
 
