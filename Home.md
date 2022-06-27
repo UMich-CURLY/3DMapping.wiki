@@ -5,17 +5,13 @@ To run our software, follow these instructions:
 ## 1. Generate Raw Data
 - Start CARLA: ./CarlaUE4.sh
   - We tested on Carla V0.9.13 with Python 3.7. You can follow the [official document](https://carla.readthedocs.io/en/0.9.13/start_quickstart/) on getting started with Carla.
-- Edit parameters in the bottom of [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py) as desired. See [Data Generation](https://github.com/UMich-CURLY/3DMapping/wiki/Data-Generation) page for additional details 
+- Edit parameters in the bottom of [GatherCarlaData.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/GatherCarlaData.py) as desired. See [Data Generation](https://github.com/UMich-CURLY/3DMapping/wiki/Data-Generation) page for additional details.
 
 - Run GatherCarlaData.py to begin saving raw data.
 - Stop CARLA when enough data has been obtained. The maps of town 06, 07, 10 could be downloaded to generate more data.
 
 ## 2. Process Data
-- Edit parameters in the bottom of [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py) as desired.
-  - cylindrical (boolean for storing voxels in cylindrical or cartesian coordinates) 
-  - parent_dir (where output are stored)
-  - t_start, t_end (starting frame and ending frame for processing)
-  - free_res (distance in meters to ray trace free space) 
+- Edit parameters in the bottom of [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py) as desired. See [Data Generation](https://github.com/UMich-CURLY/3DMapping/wiki/Data-Generation) page for additional details.
 
 - Run SceneCompletion.py to generate processed semantic scenes. 
 
