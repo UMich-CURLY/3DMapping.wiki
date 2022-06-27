@@ -11,7 +11,7 @@ To run our software, follow these instructions:
 - Stop CARLA when enough data has been obtained. The maps of town 06, 07, 10 could be downloaded to generate more data.
 
 ## 2. Process Data
-- Edit parameters in the bottom of [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py) as desired. See [Data Generation](https://github.com/UMich-CURLY/3DMapping/wiki/Data-Generation) page for additional details.
+- Edit parameters in the bottom of [SceneCompletion.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/SceneCompletion.py) as desired. See [Data Generation](https://github.com/UMich-CURLY/3DMapping/wiki/Data-Generation#scenecompletionpy) page for additional details.
 
 - Run SceneCompletion.py to generate processed semantic scenes. 
 
