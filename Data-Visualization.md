@@ -4,6 +4,9 @@ To visualize the data you may have to install the following dependencies.
  - `PIL`
  - `psutil`
  - `matplotlib`
+ - 'empy'
+ - 'catkin_pkg'
+ - 'rospkg'
  
  To use the prediction function, you should have [ROS](https://www.ros.org/) installed.
 
