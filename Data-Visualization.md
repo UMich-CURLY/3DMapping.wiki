@@ -5,7 +5,7 @@ To visualize the data you may have to install the following dependencies.
  - `psutil`
  - `matplotlib`
  
- To use the prediction funtion, you shoudl have [ROS](https://www.ros.org/) installed.
+ To use the prediction function, you should have [ROS](https://www.ros.org/) installed.
 
 ## Introduction of Scripts
 - ### [ConcatLiDAR.py](https://github.com/UMich-CURLY/3DMapping/blob/main/Data/Generation/CarlaUtils.py)
